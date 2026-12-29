@@ -475,7 +475,7 @@ const DashboardsContent = () => {
 
     <CaseSection title={t("Impact")}>
       <div className="grid grid-cols-1 gap-3 mt-2">
-        <InsightCard title={t("Efficiency")}>{t("• Reduced dashboards from 5 → 1")}<br />{t("• Decreased time to identify insights by ~30 seconds")}</InsightCard>
+        <InsightCard title={t("Efficiency")}>{t("• Reduced dashboards from 5 → 1")}<br />{t("• Enabled decision-making in under 30 seconds")}</InsightCard>
         <InsightCard title={t("Analytical Scalability")}>{t("Enabled analyses from regional strategic view down to store-level operations, including day-by-day tracking.")}</InsightCard>
         <InsightCard title={t("Analytical Precision")}>{t("Implemented a 4-5-4 calendar with SSS logic, ensuring fair and consistent comparisons aligned with retail industry standards.")}</InsightCard>
         <InsightCard title={t("Consistency")}>{t("Standardized naming conventions across dashboards.")}</InsightCard>
