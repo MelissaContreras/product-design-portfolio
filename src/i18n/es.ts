@@ -41,7 +41,7 @@ export const es: Record<string, string> = {
     "IXComercio — Rediseño del PIM y estrategia de onboarding",
   "Redesigned IXComercio's internal PIM tool to match Akeneo's design system, turning a visual request into a full system optimization with an interactive onboarding flow that eliminated manual QA training.":
     "Rediseño de la herramienta PIM interna de IXComercio para alinearla con el design system de Akeneo, convirtiendo una solicitud visual en una optimización integral del sistema con un flujo de onboarding interactivo que eliminó la capacitación manual de QA.",
-  "UX Design Lead — UX End-to-End": "UX Design Lead — UX de principio a fin",
+  "UX Design Lead — UX End-to-End · WorkCapIT (Client: IXComercio)": "UX Design Lead — UX End-to-End · WorkCapIT (Cliente: IXComercio)",
   "PIM interface, onboarding flow, and design system alignment":
     "Interfaz del PIM, flujo de onboarding y alineación con el sistema de diseño",
   "Analytics Dashboards": "Dashboards de analítica",
