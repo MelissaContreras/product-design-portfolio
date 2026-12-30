@@ -3,7 +3,7 @@ export const esCaseB: Record<string, string> = {
   "Balanced high-level summaries with detailed tables for multi-level analysis.": "Se equilibraron resúmenes de alto nivel con tablas detalladas para un análisis multinivel.",
   "To ensure optimal performance and fluid navigation, I re-engineered the model.": "Para garantizar un rendimiento óptimo y una navegación fluida, rediseñé el modelo.",
   "• Reduced dashboards from 5 → 1": "• Se redujeron los dashboards de 5 → 1",
-  "• Decreased time to identify insights by ~30 seconds": "• Se redujo el tiempo para identificar insights en ~30 segundos",
+  "• Enabled decision-making in under 30 seconds": "• Permitió tomar decisiones en menos de 30 segundos",
   "Enabled analyses from regional strategic view down to store-level operations, including day-by-day tracking.": "Se habilitaron análisis desde una vista estratégica regional hasta operaciones a nivel de tienda, incluyendo seguimiento día a día.",
   "Implemented a 4-5-4 calendar with SSS logic, ensuring fair and consistent comparisons aligned with retail industry standards.": "Se implementó un calendario 4-5-4 con lógica SSS, garantizando comparaciones justas y consistentes alineadas con los estándares de la industria retail.",
   "Standardized naming conventions across dashboards.": "Se estandarizaron las convenciones de nomenclatura en todos los dashboards.",
